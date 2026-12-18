@@ -11,8 +11,8 @@ Portfólio com os projetos construídos ao longo da disciplina.
 | CRUD em JavaScript Puro | Controle de itens com array: adicionar, listar, atualizar e remover | HTML, JavaScript | [crud-javascript](https://github.com/ifmg-cc/crud-javascript) | [crud-javascript-dusky.vercel.app](https://crud-javascript-dusky.vercel.app) |
 | Tabuada | Gera a tabuada de um número, usando eventos em JavaScript | HTML, JavaScript, Bootstrap 5 | [tabuada](https://github.com/ifmg-cc/tabuada) | [tabuada-three-puce.vercel.app](https://tabuada-three-puce.vercel.app) |
 | CRUD em React | Controle de itens com estado global no padrão Flux | React, Redux Toolkit, CSS Modules, Flexbox | [crud-react](https://github.com/ifmg-cc/crud-react) | [crud-react-two-silk.vercel.app](https://crud-react-two-silk.vercel.app) |
-| Estados e Municípios · JavaScript | Consome a API de Localidades do IBGE: estados, municípios, busca e filtro por região | HTML, CSS, JavaScript, Fetch API | [ibge-javascript](https://github.com/ifmg-cc/ibge-javascript) | [ibge-javascript-eta.vercel.app](https://ibge-javascript-eta.vercel.app) |
-| Estados e Municípios · React | A mesma aplicação em React, com a busca de dados no `useEffect` | React, Hooks, Fetch API, CSS Modules | [ibge-react](https://github.com/ifmg-cc/ibge-react) | [ibge-react-gamma.vercel.app](https://ibge-react-gamma.vercel.app) |
+| Estados Brasileiros · JavaScript | Lista os estados brasileiros consumindo a API de Localidades do IBGE | HTML, CSS, JavaScript, Fetch API | [ibge-javascript](https://github.com/ifmg-cc/ibge-javascript) | [ibge-javascript-eta.vercel.app](https://ibge-javascript-eta.vercel.app) |
+| Estados Brasileiros · React | A mesma lista em React, com a busca de dados no `useEffect` | React, Hooks, Fetch API | [ibge-react](https://github.com/ifmg-cc/ibge-react) | [ibge-react-gamma.vercel.app](https://ibge-react-gamma.vercel.app) |
 
 ## Outros projetos
 
