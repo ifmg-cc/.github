@@ -11,6 +11,8 @@ Portfólio com os projetos construídos ao longo da disciplina.
 | CRUD em JavaScript Puro | Controle de itens com array: adicionar, listar, atualizar e remover | HTML, JavaScript | [crud-javascript](https://github.com/ifmg-cc/crud-javascript) | _em breve_ |
 | Tabuada | Gera a tabuada de um número, usando eventos em JavaScript | HTML, JavaScript, Bootstrap 5 | [tabuada](https://github.com/ifmg-cc/tabuada) | _em breve_ |
 | CRUD em React | Controle de itens com estado global no padrão Flux | React, Redux Toolkit, CSS Modules, Flexbox | [crud-react](https://github.com/ifmg-cc/crud-react) | _em breve_ |
+| Estados e Municípios · JavaScript | Consome a API de Localidades do IBGE: estados, municípios, busca e filtro por região | HTML, CSS, JavaScript, Fetch API | [ibge-javascript](https://github.com/ifmg-cc/ibge-javascript) | _em breve_ |
+| Estados e Municípios · React | A mesma aplicação em React, com a busca de dados no `useEffect` | React, Hooks, Fetch API, CSS Modules | [ibge-react](https://github.com/ifmg-cc/ibge-react) | _em breve_ |
 
 ## Outros projetos
 
